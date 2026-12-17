@@ -1,2 +1,13 @@
-# Meu-Servidor-
-Desenvolvido como parte de uma atividade acadêmica da faculdade, o projeto consiste em um pequeno site criado com HTML e CSS, apresentando um serviço de hospedagem online. A página demonstra como usuários podem hospedar seus próprios sites e conhecer soluções para manter seus projetos disponíveis na internet.
+# 🌐 Hospedagem de Sites
+
+Pequeno site desenvolvido para apresentar um serviço de hospedagem online, demonstrando soluções para quem deseja publicar e manter seu próprio site na internet.
+
+## 🛠️ Tecnologias
+- HTML5
+- CSS3
+
+## 🎯 Objetivo
+Apresentar serviços de hospedagem e seus benefícios.
+
+## 🎓 Desenvolvimento
+Projeto desenvolvido como atividade acadêmica.
